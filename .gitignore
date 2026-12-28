@@ -1,0 +1,24 @@
+# Moi truong ao & Cache
+.venv/
+.pytest_cache/
+.vscode/
+__pycache__/
+*.pyc
+
+# Local SQLite Database
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Bao mat API Key (Tuyet doi khong day len Git)
+.env
+.env*.local
+
+# Frontend Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/*.tsbuildinfo
+
